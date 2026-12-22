@@ -15,7 +15,7 @@ body{{margin:0;width:1200px;height:630px;font-family:'Noto Sans CJK KR','Noto Sa
 .r{{display:flex;font-size:25px;padding:8px 0;border-bottom:1px dashed #e5e7eb}}
 .r b{{width:170px;color:{c};flex:none}} .r span{{color:#1f2937}}
 </style></head><body><div class="w">
-<div class="h"><h1>{e(name)}</h1><small>{e(line)} 계열 · 세팅 카드<br>룬 채용률 2026.11.16 기준</small></div>
+<div class="h"><h1>{e(name)}</h1><small>{e(line)} 계열 · 세팅 카드<br>시즌3 · 2026.12.22 기준</small></div>
 <div class="core">💡 {e(core)}</div>
 {row("장신구",acc)}{row("무기·엠블럼",wep+" · "+emb)}{row("개조·세공",mod+"  |  "+sg)}{row("시즌 스탯",season)}{row("스탯 추천",stat)}{row("딜사이클",cyc)}
 </div></body></html>'''
