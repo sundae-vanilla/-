@@ -1,1 +1,4 @@
 시즌3개요	📗 시즌3 룬 매커니즘 한눈에 보기	info/season2.html
+소울지도	🌌 소울스트림 보유 효과 지도 (탭하면 원본 크기)	info/soul_map.html
+소울추천	⚔️ 소울스트림 투력 우선 추천 순서	info/soul_rec.html
+소울신규	✨ 소울스트림 신규 노드 4개 (12/17)	info/soul_new.html
