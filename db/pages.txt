@@ -3,3 +3,8 @@
 소울추천	⚔️ 소울스트림 투력 우선 추천 순서	info/soul_rec.html
 소울신규	✨ 소울스트림 신규 노드 4개 (12/17)	info/soul_new.html
 시즌3룬추천	📙 시즌3 전직업 공통 추천 룬	info/season3_runes.html
+휴게보너스	🛌 휴게 보너스 · 키우기 모드	info/rest_growth.html
+휴게	🛌 휴게 보너스 · 키우기 모드	info/rest_growth.html
+키우기	🛌 휴게 보너스 · 키우기 모드	info/rest_growth.html
+키우기모드	🛌 휴게 보너스 · 키우기 모드	info/rest_growth.html
+모험가키우기	🛌 휴게 보너스 · 키우기 모드	info/rest_growth.html
